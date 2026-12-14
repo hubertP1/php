@@ -196,6 +196,40 @@ Olek jest w tablicy: nie<br />
 Utwórz tablicę z nazwami klas jako kluczami. Sprawdź funkcją `array_key_exists`,
 czy istnieje klasa `'4D'`, i wypisz wynik w postaci `tak` lub `nie`.
 
+## isset
+
+### Opis
+
+Instrukcja `isset` sprawdza, czy istnieje zmienna/klucz w tablicy i czy jego wartość nie jest `null`. Zwraca `true` lub `false`.
+
+### Składnia
+
+```php
+isset($tablica[$klucz]);
+isset($jakasZmienna)
+```
+
+### Przykład
+
+```php
+<?php
+$ocenyUcznia = ['Anna' => 5, 'Jan' => 3, 'Kasia' => 4];
+
+echo 'Jan istnieje: ' . (isset($ocenyUcznia['Jan']) ? 'tak' : 'nie') . '<br />';
+echo 'Olek istnieje: ' . (isset($ocenyUcznia['Olek']) ? 'tak' : 'nie') . '<br />';
+```
+
+Oczekiwany wynik:
+
+```text
+Jan istnieje: tak<br />
+Olek istnieje: nie<br />
+```
+
+### Zadanie
+
+Utwórz tablicę z trzema klasami i liczbą uczniów w każdej. Sprawdź funkcją `isset`, czy istnieje klasa `'4D'` i wypisz wynik w postaci `tak` lub `nie`.
+
 ## unset
 
 ### Opis
